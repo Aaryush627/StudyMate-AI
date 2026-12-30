@@ -1,0 +1,25 @@
+[server]
+maxUploadSize = 15
+
+[theme]
+base = "dark"
+primaryColor = "#625FE2"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151F34"
+textColor = "#E8EDF7"
+borderColor = "#29364E"
+font = "DM Sans:https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+headingFont = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&display=swap"
+baseRadius = "small"
+buttonRadius = "small"
+showWidgetBorder = true
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#0D1425"
+secondaryBackgroundColor = "#151F34"
+textColor = "#E8EDF7"
+borderColor = "#29364E"
+primaryColor = "#625FE2"
+linkColor = "#9997FF"

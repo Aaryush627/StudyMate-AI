@@ -1,0 +1,7 @@
+<CodeBlock language="text" editable>
+streamlit
+google-genai
+pypdf
+python-dotenv
+chromadb
+</CodeBlock>
